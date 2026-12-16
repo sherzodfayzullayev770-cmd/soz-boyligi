@@ -1,1 +1,68 @@
-PLACEHOLDER
+{
+  "code": "en",
+  "name": "Ingliz tili",
+  "flag": "🇬🇧",
+  "topics": [
+    {"name": "Oila", "words": [
+      ["ona", "mother"], ["ota", "father"], ["aka", "brother"], ["opa", "sister"],
+      ["buvi", "grandmother"], ["bobo", "grandfather"], ["o'g'il", "son"], ["qiz", "daughter"],
+      ["bola", "child"], ["xotin", "wife"], ["er", "husband"], ["qarindosh", "relative"]
+    ]},
+    {"name": "Salomlashish", "words": [
+      ["salom", "hello"], ["xayr", "goodbye"], ["rahmat", "thank you"], ["iltimos", "please"],
+      ["kechirasiz", "sorry"], ["ha", "yes"], ["yo'q", "no"], ["xush kelibsiz", "welcome"],
+      ["yaxshi tun", "good night"], ["qandaysiz", "how are you"]
+    ]},
+    {"name": "Raqamlar", "words": [
+      ["bir", "one"], ["ikki", "two"], ["uch", "three"], ["to'rt", "four"], ["besh", "five"],
+      ["olti", "six"], ["yetti", "seven"], ["sakkiz", "eight"], ["to'qqiz", "nine"], ["o'n", "ten"]
+    ]},
+    {"name": "Ovqat", "words": [
+      ["non", "bread"], ["suv", "water"], ["sut", "milk"], ["choy", "tea"], ["qahva", "coffee"],
+      ["olma", "apple"], ["banan", "banana"], ["go'sht", "meat"], ["baliq", "fish"],
+      ["tuxum", "egg"], ["guruch", "rice"], ["shakar", "sugar"]
+    ]},
+    {"name": "Uy", "words": [
+      ["uy", "house"], ["eshik", "door"], ["deraza", "window"], ["stol", "table"], ["stul", "chair"],
+      ["karavot", "bed"], ["oshxona", "kitchen"], ["hammom", "bathroom"], ["gilam", "carpet"],
+      ["chiroq", "lamp"]
+    ]},
+    {"name": "Tabiat", "words": [
+      ["quyosh", "sun"], ["oy", "moon"], ["yulduz", "star"], ["osmon", "sky"], ["tog'", "mountain"],
+      ["daryo", "river"], ["dengiz", "sea"], ["daraxt", "tree"], ["gul", "flower"], ["yomg'ir", "rain"]
+    ]},
+    {"name": "Hayvonlar", "words": [
+      ["it", "dog"], ["mushuk", "cat"], ["ot", "horse"], ["sigir", "cow"], ["qo'y", "sheep"],
+      ["tovuq", "chicken"], ["echki", "goat"], ["tuya", "camel"], ["bo'ri", "wolf"],
+      ["ayiq", "bear"], ["quyon", "rabbit"], ["burgut", "eagle"]
+    ]},
+    {"name": "Fe'llar", "words": [
+      ["yemoq", "to eat"], ["ichmoq", "to drink"], ["bormoq", "to go"], ["kelmoq", "to come"],
+      ["ko'rmoq", "to see"], ["eshitmoq", "to hear"], ["aytmoq", "to say"], ["o'qimoq", "to read"],
+      ["yozmoq", "to write"], ["ishlamoq", "to work"], ["o'ynamoq", "to play"],
+      ["uxlamoq", "to sleep"], ["sevmoq", "to love"], ["bilmoq", "to know"]
+    ]},
+    {"name": "Sifatlar", "words": [
+      ["katta", "big"], ["kichik", "small"], ["yaxshi", "good"], ["yomon", "bad"], ["yangi", "new"],
+      ["eski", "old"], ["chiroyli", "beautiful"], ["issiq", "hot"], ["sovuq", "cold"],
+      ["tez", "fast"], ["sekin", "slow"], ["baxtli", "happy"]
+    ]},
+    {"name": "Vaqt", "words": [
+      ["kun", "day"], ["tun", "night"], ["ertalab", "morning"], ["kechqurun", "evening"],
+      ["hafta", "week"], ["yil", "year"], ["soat", "hour"], ["daqiqa", "minute"],
+      ["bugun", "today"], ["ertaga", "tomorrow"]
+    ]},
+    {"name": "Transport", "words": [
+      ["mashina", "car"], ["avtobus", "bus"], ["poyezd", "train"], ["samolyot", "plane"],
+      ["velosiped", "bicycle"], ["kema", "ship"], ["taksi", "taxi"], ["metro", "subway"]
+    ]},
+    {"name": "Tana a'zolari", "words": [
+      ["bosh", "head"], ["ko'z", "eye"], ["quloq", "ear"], ["burun", "nose"], ["og'iz", "mouth"],
+      ["qo'l", "hand"], ["oyoq", "foot"], ["yurak", "heart"], ["tish", "tooth"], ["soch", "hair"]
+    ]},
+    {"name": "Kiyim", "words": [
+      ["ko'ylak", "shirt"], ["shim", "trousers"], ["poyabzal", "shoes"], ["kepka", "cap"],
+      ["palto", "coat"], ["sharf", "scarf"], ["qo'lqop", "gloves"], ["paypoq", "socks"]
+    ]}
+  ]
+}

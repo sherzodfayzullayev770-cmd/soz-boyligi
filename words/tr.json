@@ -1,0 +1,69 @@
+{
+  "code": "tr",
+  "name": "Turk tili",
+  "flag": "🇹🇷",
+  "topics": [
+    {"name": "Oila", "words": [
+      ["ona", "anne"], ["ota", "baba"], ["aka", "abi"], ["opa", "abla"],
+      ["buvi", "büyükanne"], ["bobo", "dede"], ["o'g'il", "oğul"], ["qiz", "kız"],
+      ["bola", "çocuk"], ["xotin", "eş"], ["er", "koca"], ["qarindosh", "akraba"]
+    ]},
+    {"name": "Salomlashish", "words": [
+      ["salom", "merhaba"], ["xayr", "hoşça kal"], ["rahmat", "teşekkürler"], ["iltimos", "lütfen"],
+      ["kechirasiz", "özür dilerim"], ["ha", "evet"], ["yo'q", "hayır"], ["xush kelibsiz", "hoş geldiniz"],
+      ["yaxshi tun", "iyi geceler"], ["qandaysiz", "nasılsın"]
+    ]},
+    {"name": "Raqamlar", "words": [
+      ["bir", "bir"], ["ikki", "iki"], ["uch", "üç"], ["to'rt", "dört"], ["besh", "beş"],
+      ["olti", "altı"], ["yetti", "yedi"], ["sakkiz", "sekiz"], ["to'qqiz", "dokuz"], ["o'n", "on"]
+    ]},
+    {"name": "Ovqat", "words": [
+      ["non", "ekmek"], ["suv", "su"], ["sut", "süt"], ["choy", "çay"], ["qahva", "kahve"],
+      ["olma", "elma"], ["banan", "muz"], ["go'sht", "et"], ["baliq", "balık"],
+      ["tuxum", "yumurta"], ["guruch", "pirinç"], ["shakar", "şeker"]
+    ]},
+    {"name": "Uy", "words": [
+      ["uy", "ev"], ["eshik", "kapı"], ["deraza", "pencere"], ["stol", "masa"], ["stul", "sandalye"],
+      ["karavot", "yatak"], ["oshxona", "mutfak"], ["hammom", "banyo"], ["gilam", "halı"],
+      ["chiroq", "lamba"]
+    ]},
+    {"name": "Tabiat", "words": [
+      ["quyosh", "güneş"], ["oy", "ay"], ["yulduz", "yıldız"], ["osmon", "gökyüzü"],
+      ["tog'", "dağ"], ["daryo", "nehir"], ["dengiz", "deniz"], ["daraxt", "ağaç"],
+      ["gul", "çiçek"], ["yomg'ir", "yağmur"]
+    ]},
+    {"name": "Hayvonlar", "words": [
+      ["it", "köpek"], ["mushuk", "kedi"], ["ot", "at"], ["sigir", "inek"], ["qo'y", "koyun"],
+      ["tovuq", "tavuk"], ["echki", "keçi"], ["tuya", "deve"], ["bo'ri", "kurt"],
+      ["ayiq", "ayı"], ["quyon", "tavşan"], ["burgut", "kartal"]
+    ]},
+    {"name": "Fe'llar", "words": [
+      ["yemoq", "yemek"], ["ichmoq", "içmek"], ["bormoq", "gitmek"], ["kelmoq", "gelmek"],
+      ["ko'rmoq", "görmek"], ["eshitmoq", "duymak"], ["aytmoq", "söylemek"], ["o'qimoq", "okumak"],
+      ["yozmoq", "yazmak"], ["ishlamoq", "çalışmak"], ["o'ynamoq", "oynamak"],
+      ["uxlamoq", "uyumak"], ["sevmoq", "sevmek"], ["bilmoq", "bilmek"]
+    ]},
+    {"name": "Sifatlar", "words": [
+      ["katta", "büyük"], ["kichik", "küçük"], ["yaxshi", "iyi"], ["yomon", "kötü"],
+      ["yangi", "yeni"], ["eski", "eski"], ["chiroyli", "güzel"], ["issiq", "sıcak"],
+      ["sovuq", "soğuk"], ["tez", "hızlı"], ["sekin", "yavaş"], ["baxtli", "mutlu"]
+    ]},
+    {"name": "Vaqt", "words": [
+      ["kun", "gün"], ["tun", "gece"], ["ertalab", "sabah"], ["kechqurun", "akşam"],
+      ["hafta", "hafta"], ["yil", "yıl"], ["soat", "saat"], ["daqiqa", "dakika"],
+      ["bugun", "bugün"], ["ertaga", "yarın"]
+    ]},
+    {"name": "Transport", "words": [
+      ["mashina", "araba"], ["avtobus", "otobüs"], ["poyezd", "tren"], ["samolyot", "uçak"],
+      ["velosiped", "bisiklet"], ["kema", "gemi"], ["taksi", "taksi"], ["metro", "metro"]
+    ]},
+    {"name": "Tana a'zolari", "words": [
+      ["bosh", "baş"], ["ko'z", "göz"], ["quloq", "kulak"], ["burun", "burun"], ["og'iz", "ağız"],
+      ["qo'l", "el"], ["oyoq", "ayak"], ["yurak", "kalp"], ["tish", "diş"], ["soch", "saç"]
+    ]},
+    {"name": "Kiyim", "words": [
+      ["ko'ylak", "gömlek"], ["shim", "pantolon"], ["poyabzal", "ayakkabı"], ["kepka", "şapka"],
+      ["palto", "palto"], ["sharf", "atkı"], ["qo'lqop", "eldiven"], ["paypoq", "çorap"]
+    ]}
+  ]
+}
