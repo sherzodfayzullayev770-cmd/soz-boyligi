@@ -1,0 +1,69 @@
+{
+  "code": "de",
+  "name": "Nemis tili",
+  "flag": "🇩🇪",
+  "topics": [
+    {"name": "Oila", "words": [
+      ["ona", "Mutter"], ["ota", "Vater"], ["aka", "Bruder"], ["opa", "Schwester"],
+      ["buvi", "Großmutter"], ["bobo", "Großvater"], ["o'g'il", "Sohn"], ["qiz", "Tochter"],
+      ["bola", "Kind"], ["xotin", "Ehefrau"], ["er", "Ehemann"], ["qarindosh", "Verwandter"]
+    ]},
+    {"name": "Salomlashish", "words": [
+      ["salom", "Hallo"], ["xayr", "Tschüss"], ["rahmat", "Danke"], ["iltimos", "bitte"],
+      ["kechirasiz", "Entschuldigung"], ["ha", "ja"], ["yo'q", "nein"], ["xush kelibsiz", "willkommen"],
+      ["yaxshi tun", "gute Nacht"], ["qandaysiz", "wie geht es dir"]
+    ]},
+    {"name": "Raqamlar", "words": [
+      ["bir", "eins"], ["ikki", "zwei"], ["uch", "drei"], ["to'rt", "vier"], ["besh", "fünf"],
+      ["olti", "sechs"], ["yetti", "sieben"], ["sakkiz", "acht"], ["to'qqiz", "neun"], ["o'n", "zehn"]
+    ]},
+    {"name": "Ovqat", "words": [
+      ["non", "Brot"], ["suv", "Wasser"], ["sut", "Milch"], ["choy", "Tee"], ["qahva", "Kaffee"],
+      ["olma", "Apfel"], ["banan", "Banane"], ["go'sht", "Fleisch"], ["baliq", "Fisch"],
+      ["tuxum", "Ei"], ["guruch", "Reis"], ["shakar", "Zucker"]
+    ]},
+    {"name": "Uy", "words": [
+      ["uy", "Haus"], ["eshik", "Tür"], ["deraza", "Fenster"], ["stol", "Tisch"], ["stul", "Stuhl"],
+      ["karavot", "Bett"], ["oshxona", "Küche"], ["hammom", "Badezimmer"], ["gilam", "Teppich"],
+      ["chiroq", "Lampe"]
+    ]},
+    {"name": "Tabiat", "words": [
+      ["quyosh", "Sonne"], ["oy", "Mond"], ["yulduz", "Stern"], ["osmon", "Himmel"],
+      ["tog'", "Berg"], ["daryo", "Fluss"], ["dengiz", "Meer"], ["daraxt", "Baum"],
+      ["gul", "Blume"], ["yomg'ir", "Regen"]
+    ]},
+    {"name": "Hayvonlar", "words": [
+      ["it", "Hund"], ["mushuk", "Katze"], ["ot", "Pferd"], ["sigir", "Kuh"], ["qo'y", "Schaf"],
+      ["tovuq", "Huhn"], ["echki", "Ziege"], ["tuya", "Kamel"], ["bo'ri", "Wolf"],
+      ["ayiq", "Bär"], ["quyon", "Kaninchen"], ["burgut", "Adler"]
+    ]},
+    {"name": "Fe'llar", "words": [
+      ["yemoq", "essen"], ["ichmoq", "trinken"], ["bormoq", "gehen"], ["kelmoq", "kommen"],
+      ["ko'rmoq", "sehen"], ["eshitmoq", "hören"], ["aytmoq", "sagen"], ["o'qimoq", "lesen"],
+      ["yozmoq", "schreiben"], ["ishlamoq", "arbeiten"], ["o'ynamoq", "spielen"],
+      ["uxlamoq", "schlafen"], ["sevmoq", "lieben"], ["bilmoq", "wissen"]
+    ]},
+    {"name": "Sifatlar", "words": [
+      ["katta", "groß"], ["kichik", "klein"], ["yaxshi", "gut"], ["yomon", "schlecht"],
+      ["yangi", "neu"], ["eski", "alt"], ["chiroyli", "schön"], ["issiq", "heiß"],
+      ["sovuq", "kalt"], ["tez", "schnell"], ["sekin", "langsam"], ["baxtli", "glücklich"]
+    ]},
+    {"name": "Vaqt", "words": [
+      ["kun", "Tag"], ["tun", "Nacht"], ["ertalab", "Morgen"], ["kechqurun", "Abend"],
+      ["hafta", "Woche"], ["yil", "Jahr"], ["soat", "Stunde"], ["daqiqa", "Minute"],
+      ["bugun", "heute"], ["ertaga", "morgen"]
+    ]},
+    {"name": "Transport", "words": [
+      ["mashina", "Auto"], ["avtobus", "Bus"], ["poyezd", "Zug"], ["samolyot", "Flugzeug"],
+      ["velosiped", "Fahrrad"], ["kema", "Schiff"], ["taksi", "Taxi"], ["metro", "U-Bahn"]
+    ]},
+    {"name": "Tana a'zolari", "words": [
+      ["bosh", "Kopf"], ["ko'z", "Auge"], ["quloq", "Ohr"], ["burun", "Nase"], ["og'iz", "Mund"],
+      ["qo'l", "Hand"], ["oyoq", "Fuß"], ["yurak", "Herz"], ["tish", "Zahn"], ["soch", "Haare"]
+    ]},
+    {"name": "Kiyim", "words": [
+      ["ko'ylak", "Hemd"], ["shim", "Hose"], ["poyabzal", "Schuhe"], ["kepka", "Mütze"],
+      ["palto", "Mantel"], ["sharf", "Schal"], ["qo'lqop", "Handschuhe"], ["paypoq", "Socken"]
+    ]}
+  ]
+}
