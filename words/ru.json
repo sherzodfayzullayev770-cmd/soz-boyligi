@@ -1,0 +1,69 @@
+{
+  "code": "ru",
+  "name": "Rus tili",
+  "flag": "🇷🇺",
+  "topics": [
+    {"name": "Oila", "words": [
+      ["ona", "мама"], ["ota", "папа"], ["aka", "брат"], ["opa", "сестра"],
+      ["buvi", "бабушка"], ["bobo", "дедушка"], ["o'g'il", "сын"], ["qiz", "дочь"],
+      ["bola", "ребёнок"], ["xotin", "жена"], ["er", "муж"], ["qarindosh", "родственник"]
+    ]},
+    {"name": "Salomlashish", "words": [
+      ["salom", "привет"], ["xayr", "пока"], ["rahmat", "спасибо"], ["iltimos", "пожалуйста"],
+      ["kechirasiz", "извините"], ["ha", "да"], ["yo'q", "нет"], ["xush kelibsiz", "добро пожаловать"],
+      ["yaxshi tun", "спокойной ночи"], ["qandaysiz", "как дела"]
+    ]},
+    {"name": "Raqamlar", "words": [
+      ["bir", "один"], ["ikki", "два"], ["uch", "три"], ["to'rt", "четыре"], ["besh", "пять"],
+      ["olti", "шесть"], ["yetti", "семь"], ["sakkiz", "восемь"], ["to'qqiz", "девять"], ["o'n", "десять"]
+    ]},
+    {"name": "Ovqat", "words": [
+      ["non", "хлеб"], ["suv", "вода"], ["sut", "молоко"], ["choy", "чай"], ["qahva", "кофе"],
+      ["olma", "яблоко"], ["banan", "банан"], ["go'sht", "мясо"], ["baliq", "рыба"],
+      ["tuxum", "яйцо"], ["guruch", "рис"], ["shakar", "сахар"]
+    ]},
+    {"name": "Uy", "words": [
+      ["uy", "дом"], ["eshik", "дверь"], ["deraza", "окно"], ["stol", "стол"], ["stul", "стул"],
+      ["karavot", "кровать"], ["oshxona", "кухня"], ["hammom", "ванная"], ["gilam", "ковёр"],
+      ["chiroq", "лампа"]
+    ]},
+    {"name": "Tabiat", "words": [
+      ["quyosh", "солнце"], ["oy", "луна"], ["yulduz", "звезда"], ["osmon", "небо"],
+      ["tog'", "гора"], ["daryo", "река"], ["dengiz", "море"], ["daraxt", "дерево"],
+      ["gul", "цветок"], ["yomg'ir", "дождь"]
+    ]},
+    {"name": "Hayvonlar", "words": [
+      ["it", "собака"], ["mushuk", "кошка"], ["ot", "лошадь"], ["sigir", "корова"],
+      ["qo'y", "овца"], ["tovuq", "курица"], ["echki", "коза"], ["tuya", "верблюд"],
+      ["bo'ri", "волк"], ["ayiq", "медведь"], ["quyon", "кролик"], ["burgut", "орёл"]
+    ]},
+    {"name": "Fe'llar", "words": [
+      ["yemoq", "есть"], ["ichmoq", "пить"], ["bormoq", "идти"], ["kelmoq", "приходить"],
+      ["ko'rmoq", "видеть"], ["eshitmoq", "слышать"], ["aytmoq", "говорить"], ["o'qimoq", "читать"],
+      ["yozmoq", "писать"], ["ishlamoq", "работать"], ["o'ynamoq", "играть"],
+      ["uxlamoq", "спать"], ["sevmoq", "любить"], ["bilmoq", "знать"]
+    ]},
+    {"name": "Sifatlar", "words": [
+      ["katta", "большой"], ["kichik", "маленький"], ["yaxshi", "хороший"], ["yomon", "плохой"],
+      ["yangi", "новый"], ["eski", "старый"], ["chiroyli", "красивый"], ["issiq", "горячий"],
+      ["sovuq", "холодный"], ["tez", "быстрый"], ["sekin", "медленный"], ["baxtli", "счастливый"]
+    ]},
+    {"name": "Vaqt", "words": [
+      ["kun", "день"], ["tun", "ночь"], ["ertalab", "утро"], ["kechqurun", "вечер"],
+      ["hafta", "неделя"], ["yil", "год"], ["soat", "час"], ["daqiqa", "минута"],
+      ["bugun", "сегодня"], ["ertaga", "завтра"]
+    ]},
+    {"name": "Transport", "words": [
+      ["mashina", "машина"], ["avtobus", "автобус"], ["poyezd", "поезд"], ["samolyot", "самолёт"],
+      ["velosiped", "велосипед"], ["kema", "корабль"], ["taksi", "такси"], ["metro", "метро"]
+    ]},
+    {"name": "Tana a'zolari", "words": [
+      ["bosh", "голова"], ["ko'z", "глаз"], ["quloq", "ухо"], ["burun", "нос"], ["og'iz", "рот"],
+      ["qo'l", "рука"], ["oyoq", "нога"], ["yurak", "сердце"], ["tish", "зуб"], ["soch", "волосы"]
+    ]},
+    {"name": "Kiyim", "words": [
+      ["ko'ylak", "рубашка"], ["shim", "брюки"], ["poyabzal", "обувь"], ["kepka", "кепка"],
+      ["palto", "пальто"], ["sharf", "шарф"], ["qo'lqop", "перчатки"], ["paypoq", "носки"]
+    ]}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "code": "ar",
+  "name": "Arab tili",
+  "flag": "🇸🇦",
+  "rtl": true,
+  "topics": [
+    {"name": "Oila", "words": [
+      ["ona", "أم"], ["ota", "أب"], ["aka", "أخ"], ["opa", "أخت"],
+      ["buvi", "جدة"], ["bobo", "جد"], ["o'g'il", "ابن"], ["qiz", "ابنة"],
+      ["bola", "طفل"], ["xotin", "زوجة"], ["er", "زوج"], ["qarindosh", "قريب"]
+    ]},
+    {"name": "Salomlashish", "words": [
+      ["salom", "مرحبا"], ["xayr", "وداعا"], ["rahmat", "شكرا"], ["iltimos", "من فضلك"],
+      ["kechirasiz", "آسف"], ["ha", "نعم"], ["yo'q", "لا"], ["xush kelibsiz", "أهلا وسهلا"],
+      ["yaxshi tun", "تصبح على خير"], ["qandaysiz", "كيف حالك"]
+    ]},
+    {"name": "Raqamlar", "words": [
+      ["bir", "واحد"], ["ikki", "اثنان"], ["uch", "ثلاثة"], ["to'rt", "أربعة"], ["besh", "خمسة"],
+      ["olti", "ستة"], ["yetti", "سبعة"], ["sakkiz", "ثمانية"], ["to'qqiz", "تسعة"], ["o'n", "عشرة"]
+    ]},
+    {"name": "Ovqat", "words": [
+      ["non", "خبز"], ["suv", "ماء"], ["sut", "حليب"], ["choy", "شاي"], ["qahva", "قهوة"],
+      ["olma", "تفاحة"], ["banan", "موز"], ["go'sht", "لحم"], ["baliq", "سمك"],
+      ["tuxum", "بيضة"], ["guruch", "أرز"], ["shakar", "سكر"]
+    ]},
+    {"name": "Uy", "words": [
+      ["uy", "بيت"], ["eshik", "باب"], ["deraza", "نافذة"], ["stol", "طاولة"], ["stul", "كرسي"],
+      ["karavot", "سرير"], ["oshxona", "مطبخ"], ["hammom", "حمام"], ["gilam", "سجادة"],
+      ["chiroq", "مصباح"]
+    ]},
+    {"name": "Tabiat", "words": [
+      ["quyosh", "شمس"], ["oy", "قمر"], ["yulduz", "نجمة"], ["osmon", "سماء"],
+      ["tog'", "جبل"], ["daryo", "نهر"], ["dengiz", "بحر"], ["daraxt", "شجرة"],
+      ["gul", "زهرة"], ["yomg'ir", "مطر"]
+    ]},
+    {"name": "Hayvonlar", "words": [
+      ["it", "كلب"], ["mushuk", "قطة"], ["ot", "حصان"], ["sigir", "بقرة"], ["qo'y", "خروف"],
+      ["tovuq", "دجاجة"], ["echki", "عنزة"], ["tuya", "جمل"], ["bo'ri", "ذئب"],
+      ["ayiq", "دب"], ["quyon", "أرنب"], ["burgut", "نسر"]
+    ]},
+    {"name": "Fe'llar", "words": [
+      ["yemoq", "يأكل"], ["ichmoq", "يشرب"], ["bormoq", "يذهب"], ["kelmoq", "يأتي"],
+      ["ko'rmoq", "يرى"], ["eshitmoq", "يسمع"], ["aytmoq", "يقول"], ["o'qimoq", "يقرأ"],
+      ["yozmoq", "يكتب"], ["ishlamoq", "يعمل"], ["o'ynamoq", "يلعب"],
+      ["uxlamoq", "ينام"], ["sevmoq", "يحب"], ["bilmoq", "يعرف"]
+    ]},
+    {"name": "Sifatlar", "words": [
+      ["katta", "كبير"], ["kichik", "صغير"], ["yaxshi", "جيد"], ["yomon", "سيء"],
+      ["yangi", "جديد"], ["eski", "قديم"], ["chiroyli", "جميل"], ["issiq", "حار"],
+      ["sovuq", "بارد"], ["tez", "سريع"], ["sekin", "بطيء"], ["baxtli", "سعيد"]
+    ]},
+    {"name": "Vaqt", "words": [
+      ["kun", "يوم"], ["tun", "ليل"], ["ertalab", "صباح"], ["kechqurun", "مساء"],
+      ["hafta", "أسبوع"], ["yil", "سنة"], ["soat", "ساعة"], ["daqiqa", "دقيقة"],
+      ["bugun", "اليوم"], ["ertaga", "غدا"]
+    ]},
+    {"name": "Transport", "words": [
+      ["mashina", "سيارة"], ["avtobus", "حافلة"], ["poyezd", "قطار"], ["samolyot", "طائرة"],
+      ["velosiped", "دراجة"], ["kema", "سفينة"], ["taksi", "تاكسي"], ["metro", "مترو"]
+    ]},
+    {"name": "Tana a'zolari", "words": [
+      ["bosh", "رأس"], ["ko'z", "عين"], ["quloq", "أذن"], ["burun", "أنف"], ["og'iz", "فم"],
+      ["qo'l", "يد"], ["oyoq", "قدم"], ["yurak", "قلب"], ["tish", "سن"], ["soch", "شعر"]
+    ]},
+    {"name": "Kiyim", "words": [
+      ["ko'ylak", "قميص"], ["shim", "بنطال"], ["poyabzal", "حذاء"], ["kepka", "قبعة"],
+      ["palto", "معطف"], ["sharf", "وشاح"], ["qo'lqop", "قفازات"], ["paypoq", "جوارب"]
+    ]}
+  ]
+}
