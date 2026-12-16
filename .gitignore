@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Baza fayllari (ilova o'zi yaratadi)
+*.db
+*.db-journal
+
+# Streamlit sirlari
+.streamlit/secrets.toml
+
+# Tizim fayllari
+.DS_Store
