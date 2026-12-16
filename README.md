@@ -38,7 +38,8 @@ Brauzerda `http://localhost:8501` manzili ochiladi.
 
 ## Fayllar
 
-- `streamlit_app.py` — butun ilova (kirish nuqtasi).
+- `streamlit_app.py` — kirish nuqtasi: sozlamalar va asosiy oqim.
+- `soz/` — ilova kodi: ma'lumotlar, baza, sahifalar va CSS.
 - `words/*.json` — so'zlar bazasi: `en`, `ru`, `tr`, `de`, `es`, `ar`.
 - `requirements.txt` — kerakli kutubxona.
 - `soz_boyligi.db` — ilova birinchi ishga tushganda o'zi yaratiladi.
