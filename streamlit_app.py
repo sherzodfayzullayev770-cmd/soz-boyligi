@@ -94,5 +94,11 @@ def main() -> None:
     else:
         page_home(lang, topic)
 
+    st.markdown(
+        '<div class="credit">SHERZOD FAYZULLAYEV CREATED</div>',
+        unsafe_allow_html=True,
+    )
+
+
 
 main()

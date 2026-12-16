@@ -16,12 +16,18 @@ from .config import *
 from .data import *
 from .db import *
 
-
+# Yordamchilar
+# --------------------------------------------------------------------------- #
 def level_of(stars: int) -> tuple[int, str, float]:
     index = min(stars // LEVEL_STEP, len(LEVEL_NAMES) - 1)
     into = stars % LEVEL_STEP
     percent = 100.0 if index == len(LEVEL_NAMES) - 1 else into / LEVEL_STEP * 100
     return index + 1, LEVEL_NAMES[index], percent
+
+
+def level_index(stars: int) -> int:
+    """Ball bo'yicha daraja raqami: 0 (eng past) dan 5 (eng yuqori) gacha."""
+    return min(max(0, int(stars)) // LEVEL_STEP, len(LEVEL_NAMES) - 1)
 
 
 def studied_today() -> tuple[int, int]:
@@ -54,3 +60,12 @@ def shuffle(items: list) -> list:
     out = list(items)
     random.shuffle(out)
     return out
+
+
+def fresh_deck(key: str, words: list[dict], size: int) -> None:
+    st.session_state[key] = shuffle(words)[:size]
+
+
+# --------------------------------------------------------------------------- #
+# CSS
+# --------------------------------------------------------------------------- #
