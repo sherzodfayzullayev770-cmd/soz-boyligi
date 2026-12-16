@@ -1,0 +1,47 @@
+/* Formalar */
+.stTextInput input{
+  border-radius:16px !important; border:2px solid #dfe6f2 !important;
+  padding:0.7rem 0.9rem !important; font-size:16px !important; color:var(--ink) !important;
+  background:#fff !important;
+}
+.stTextInput input:focus{border-color:#8bd3ff !important; box-shadow:0 0 0 3px rgba(28,176,246,.15) !important;}
+div[data-baseweb="select"] > div{
+  border-radius:16px !important; border:2px solid #dfe6f2 !important;
+  background:#fff !important; min-height:46px;
+}
+div[data-baseweb="select"] *{font-size:14.5px !important;}
+label, .stSelectbox label, .stTextInput label, .stNumberInput label{
+  font-size:12.5px !important; font-weight:700 !important; color:#6b7280 !important;
+  letter-spacing:.2px;
+}
+.stNumberInput input{border-radius:14px !important; font-size:15px !important;}
+
+/* Streamlit progress */
+.stProgress > div > div{background:#e9eef7 !important; border-radius:999px !important; height:12px !important;}
+.stProgress > div > div > div{
+  background:linear-gradient(90deg,#58cc02,#7ee21a) !important; border-radius:999px !important;
+}
+.stProgress p, .stProgress div[data-testid="stText"]{font-size:12px !important; color:#6b7280 !important;}
+
+div[data-testid="stRadio"] label{font-size:14px !important;}
+hr{border-color:#eef2f9;}
+
+@media (max-width:640px){
+  /* Streamlit ustunlarni mobilda ustma-ust qo'yadi — tugmalar qator bo'lib qolsin */
+  div[data-testid="stHorizontalBlock"]{flex-direction:row !important; flex-wrap:nowrap !important; gap:7px !important;}
+  div[data-testid="stColumn"]{min-width:0 !important; width:auto !important; flex:1 1 0 !important;}
+}
+@media (max-width:480px){
+  .block-container{padding:0.7rem 0.75rem 3rem 0.75rem;}
+  .hero{border-radius:22px; padding:15px 15px 13px;}
+  .hero-title{font-size:20px;}
+  .word{font-size:29px;}
+  .word.rtl{font-size:33px;}
+  .card{padding:14px; border-radius:21px;}
+  .wordbox{padding:24px 12px; border-radius:24px;}
+  .stButton > button{min-height:44px; font-size:14px !important;}
+  .grid2{gap:8px;}
+  .stat{padding:11px 12px;}
+  .stat .num{font-size:20px;}
+}
+</style>
