@@ -14,7 +14,8 @@ import streamlit as st
 
 from .config import *
 
-
+# Ma'lumotlar
+# --------------------------------------------------------------------------- #
 @st.cache_data
 def load_langs() -> dict:
     langs: dict = {}
@@ -68,3 +69,38 @@ def pool(lang: str, topic: str) -> list[dict]:
 
 def uid_of(lang: str, word: dict) -> str:
     return f"{lang}:{word['uz']}"
+
+
+# Qiyinlik
+# --------------------------------------------------------------------------- #
+def similar(a: str, b: str) -> bool:
+    """Ikki so'z yozilishi yaqinmi (bir xil boshlanish yoki juda o'xshash uzunlik)."""
+    na, nb = norm(a), norm(b)
+    if not na or not nb or na == nb:
+        return False
+    if na[:2] == nb[:2]:
+        return True
+    short, long_ = sorted((len(na), len(nb)))
+    return long_ - short <= 1 and na[:1] == nb[:1]
+
+
+def hard_score(word: dict, words: list[dict]) -> float:
+    """So'zning taxminiy qiyinligi: uzunlik + o'xshash so'zlar soni."""
+    close = sum(1 for w in words if similar(word["w"], w["w"]))
+    return len(norm(word["w"])) + close * 1.5
+
+
+def pick_words(words: list[dict], size: int, level: int) -> list[dict]:
+    """Darajaga mos so'zlar: pastki darajada oson, yuqori darajada qiyin."""
+    size = min(size, len(words))
+    ordered = sorted(words, key=lambda w: hard_score(w, words))
+    if level <= 1:
+        head = ordered[: max(size * 2, len(ordered) // 2)]
+        return random.sample(head, min(size, len(head)))
+    if level >= 4:
+        tail = ordered[len(ordered) // 2:]
+        return random.sample(tail, min(size, len(tail)))
+    return random.sample(words, size)
+
+
+# --------------------------------------------------------------------------- #

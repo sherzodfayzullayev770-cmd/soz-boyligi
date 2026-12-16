@@ -17,17 +17,18 @@ from .data import *
 from .db import *
 from .ui import *
 
-
 def page_write(lang: str, topic: str) -> None:
     words = pool(lang, topic)
     if not words:
         st.info("Bu mavzuda so'z topilmadi.")
         return
 
+    level = level_index(profile()["stars"])
+    size = WRITE_LEN - 2 if level <= 1 else WRITE_LEN + 4 if level >= 4 else WRITE_LEN
     deck_key = f"{lang}|{topic}"
     if st.session_state.get("write_key") != deck_key:
         st.session_state.write_key = deck_key
-        st.session_state.write_qs = shuffle(words)[: min(WRITE_LEN, len(words))]
+        st.session_state.write_qs = pick_words(words, min(size, len(words)), level)
         st.session_state.write_i = 0
         st.session_state.write_score = 0
         st.session_state.write_state = None
@@ -52,7 +53,7 @@ def page_write(lang: str, topic: str) -> None:
         )
         c1, c2 = st.columns(2)
         if c1.button("🔁 Yana yozish", use_container_width=True, type="primary", key="write_again"):
-            st.session_state.write_qs = shuffle(words)[: min(WRITE_LEN, len(words))]
+            st.session_state.write_qs = pick_words(words, min(size, len(words)), level)
             st.session_state.write_i = 0
             st.session_state.write_score = 0
             st.session_state.write_state = None
@@ -72,11 +73,19 @@ def page_write(lang: str, topic: str) -> None:
     )
     state = st.session_state.write_state
     if state is None:
+        hint_html = (
+            '<div class="word-sub">Tarjima qiling</div>' if level <= 3 else ""
+        )
+        lang_html = (
+            f'<div class="muted" style="font-size:12.5px;">{html_escape(LANGS[lang]["name"])}</div>'
+            if level <= 2
+            else ""
+        )
         st.markdown(
             f"""<div class="wordbox">
-              <div class="word-sub">Tarjima qiling</div>
+              {hint_html}
               <div class="word" style="font-size:29px;">{html_escape(question['uz'])}</div>
-              <div class="muted" style="font-size:12.5px;">{html_escape(LANGS[lang]['name'])}</div>
+              {lang_html}
             </div>""",
             unsafe_allow_html=True,
         )
@@ -128,3 +137,5 @@ def page_write(lang: str, topic: str) -> None:
                 if st.session_state.write_i >= len(questions):
                     st.session_state.write_done = True
                 st.rerun()
+
+
